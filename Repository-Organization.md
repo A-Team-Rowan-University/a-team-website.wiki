@@ -1,4 +1,4 @@
-There are three main repositories: resource-website (this repository), [resource-website-backend](https://github.com/A-Team-Rowan-University/resource-website-backend), and [resource-website-frontend](https://github.com/A-Team-Rowan-University/resource-website-frontend].
+There are three main repositories: resource-website (this repository), [resource-website-backend](https://github.com/A-Team-Rowan-University/resource-website-backend), and [resource-website-frontend](https://github.com/A-Team-Rowan-University/resource-website-frontend).
 
 ### Resource Website Frontend
 This contains the Elm source code and static assets for the frontend that gets sent to people's web browsers.
